@@ -1,0 +1,17 @@
+# Preserve every existing file byte-for-byte, overriding inherited autocrlf settings.
+# Treat preserved CRLF endings as valid when Git performs whitespace checks.
+* -text whitespace=cr-at-eol
+
+# Binary assets
+*.glb binary
+*.gltf binary
+*.mp3 binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.wasm binary
+*.node binary
+*.zip binary
+*.ttf binary

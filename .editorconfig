@@ -1,0 +1,13 @@
+root = true
+
+# Intentionally omit end_of_line so existing mixed line endings are not normalized.
+[*]
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+
+[*.{js,css,html,json,md}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
